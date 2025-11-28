@@ -1,0 +1,52 @@
+/* ===== Page Container ===== */
+.page-container {
+  max-width: 1200px;  /* maximum content width */
+  margin: 0 auto;     /* center content */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ===== For Home / Wishlist / Cart Grids ===== */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* ===== Product / Card Styling ===== */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* ===== Product Image ===== */
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+/* ===== Responsive adjustments ===== */
+@media screen and (max-width: 768px) {
+  .product-card img {
+    height: 180px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .product-card img {
+    height: 150px;
+  }
+}

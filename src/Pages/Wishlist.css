@@ -1,0 +1,124 @@
+/* ===== Wishlist Page ===== */
+
+.wishlist-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Empty Wishlist Message */
+.wishlist-container p {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+}
+
+/* Wishlist Item Card */
+.wishlist-item {
+  display: flex;
+  gap: 20px;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.wishlist-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Wishlist Item Left (Image) */
+.wishlist-item-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wishlist-item-left img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  padding: 5px;
+}
+
+/* Wishlist Item Right (Details) */
+.wishlist-item-right {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wishlist-item-right h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.wishlist-item-right p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Delete Button */
+.btn-delet {
+  padding: 8px 15px;
+  width: fit-content;
+  background-color: #f44336;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+  margin-top: 8px;
+}
+
+.btn-delet:hover {
+  background-color: #c62828;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+  .wishlist-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wishlist-item-left img {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .wishlist-container {
+    padding: 10px;
+    gap: 15px;
+  }
+
+  .wishlist-item-right h3 {
+    font-size: 16px;
+  }
+
+  .wishlist-item-right p {
+    font-size: 13px;
+  }
+
+  .btn-delet {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}

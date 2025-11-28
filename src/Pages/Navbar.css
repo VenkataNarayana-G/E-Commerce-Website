@@ -1,0 +1,27 @@
+.navbar-contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #0b7af3;
+  color: white;
+}
+
+.navbar-middle, .navbar-right {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-middle a p,
+.navbar-right a p {
+  margin: 0;
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navbar-middle a p:hover,
+.navbar-right a p:hover {
+  color: #ff4d6d;
+}
